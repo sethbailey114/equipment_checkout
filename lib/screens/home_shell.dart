@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 
+import 'analytics_screen.dart';
 import 'borrowers_screen.dart';
 import 'checkouts_screen.dart';
 import 'equipment_screen.dart';
@@ -20,6 +21,7 @@ class _HomeShellState extends State<HomeShell> {
     BorrowersScreen(),
     CheckoutsScreen(),
     HistoryScreen(),
+    AnalyticsScreen(),
   ];
 
   @override
@@ -49,6 +51,11 @@ class _HomeShellState extends State<HomeShell> {
             icon: Icon(Icons.history),
             selectedIcon: Icon(Icons.history_toggle_off),
             label: 'History',
+          ),
+          NavigationDestination(
+            icon: Icon(Icons.bar_chart_outlined),
+            selectedIcon: Icon(Icons.bar_chart),
+            label: 'Analytics',
           ),
         ],
       ),
